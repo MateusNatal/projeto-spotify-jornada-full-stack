@@ -17,6 +17,14 @@
   <img alt="Testes" src="https://img.shields.io/badge/testes-30%20passando-ff6a3d" />
 </p>
 
+<p align="center">
+  <a href="https://mateusnatal.github.io/projeto-spotify-jornada-full-stack/"><strong>▶ Abrir o site</strong></a>
+  ·
+  <a href="#como-rodar">Rodar localmente</a>
+  ·
+  <a href="#api">Endpoints da API</a>
+</p>
+
 ![Página inicial do Sintonia](docs/screenshots/home.png)
 
 ## Sobre o projeto
@@ -105,12 +113,14 @@ npm test        # 9 testes da API + 21 do front (reducer, utilitários e fluxos 
 npm run lint
 ```
 
+[![CI e deploy](https://github.com/MateusNatal/projeto-spotify-jornada-full-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/MateusNatal/projeto-spotify-jornada-full-stack/actions/workflows/ci.yml)
+
 O GitHub Actions roda testes e lint a cada push e publica a versão estática no GitHub Pages.
 
 ## Deploy
 
 - **Render** (API + site no mesmo serviço): o arquivo `render.yaml` já tem a configuração. Basta criar um Blueprint apontando para o repositório.
-- **GitHub Pages** (versão estática, sem API): feito pelo workflow `.github/workflows/ci.yml`.
+- **GitHub Pages** (versão estática, sem API): feito pelo workflow `.github/workflows/ci.yml` e disponível em <https://mateusnatal.github.io/projeto-spotify-jornada-full-stack/>.
 
 ## Créditos
 
