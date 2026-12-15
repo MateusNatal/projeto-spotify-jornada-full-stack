@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "ultima-saudade-ao-vivo-henrique-e-juliano",
+    "name": "Última Saudade - Ao Vivo",
+    "artist": "Henrique & Juliano",
+    "artistId": "henrique-e-juliano",
+    "image": "https://i.scdn.co/image/ab67616d00001e022774b00531d558bc19e12a24",
+    "duration": "2:30",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-saudade.mp3"
+  },
+  {
+    "id": "xonei-henrique-e-juliano",
+    "name": "Xonei",
+    "artist": "Henrique & Juliano",
+    "artistId": "henrique-e-juliano",
+    "image": "https://i.scdn.co/image/ab67616d00001e02af41105c5cd91b28f2cf219d",
+    "duration": "2:34",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-saudade.mp3"
+  },
+  {
+    "id": "paredoes-henrique-e-juliano",
+    "name": "Paredões",
+    "artist": "Henrique & Juliano",
+    "artistId": "henrique-e-juliano",
+    "image": "https://i.scdn.co/image/ab67616d00001e02656f8291d741ad247ef330fe",
+    "duration": "2:55",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-saudade.mp3"
+  },
+  {
+    "id": "amigo-da-minha-saudade-ao-vivo-henrique-e-juliano",
+    "name": "Amigo Da Minha Saudade - Ao Vivo",
+    "artist": "Henrique & Juliano",
+    "artistId": "henrique-e-juliano",
+    "image": "https://i.scdn.co/image/ab67616d00001e022774b00531d558bc19e12a24",
+    "duration": "2:30",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-saudade.mp3"
+  },
+  {
+    "id": "seja-ex-ao-vivo-henrique-e-juliano",
+    "name": "Seja Ex - Ao Vivo",
+    "artist": "Henrique & Juliano",
+    "artistId": "henrique-e-juliano",
+    "image": "https://i.scdn.co/image/ab67616d00001e022774b00531d558bc19e12a24",
+    "duration": "3:12",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-saudade.mp3"
+  },
+  {
+    "id": "de-tras-pra-frente-ao-vivo-henrique-e-juliano",
+    "name": "De Trás Pra Frente - Ao Vivo",
+    "artist": "Henrique & Juliano",
+    "artistId": "henrique-e-juliano",
+    "image": "https://i.scdn.co/image/ab67616d00001e0299c540c0f78793fcea84a920",
+    "duration": "2:43",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-saudade.mp3"
+  },
+  {
+    "id": "aquela-pessoa-ao-vivo-henrique-e-juliano",
+    "name": "Aquela Pessoa - Ao Vivo",
+    "artist": "Henrique & Juliano",
+    "artistId": "henrique-e-juliano",
+    "image": "https://i.scdn.co/image/ab67616d00001e0299c540c0f78793fcea84a920",
+    "duration": "2:46",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-saudade.mp3"
+  },
+  {
+    "id": "meu-amor-ao-vivo-henrique-e-juliano",
+    "name": "Meu Amor - Ao Vivo",
+    "artist": "Henrique & Juliano",
+    "artistId": "henrique-e-juliano",
+    "image": "https://i.scdn.co/image/ab67616d00001e0299c540c0f78793fcea84a920",
+    "duration": "2:54",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-saudade.mp3"
+  },
+  {
+    "id": "como-e-que-a-gente-fica-ao-vivo-henrique-e-juliano",
+    "name": "Como É Que A Gente Fica - Ao Vivo",
+    "artist": "Henrique & Juliano",
+    "artistId": "henrique-e-juliano",
+    "image": "https://i.scdn.co/image/ab67616d00001e025bb6668a856035550a66fc31",
+    "duration": "2:43",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-saudade.mp3"
+  },
+  {
+    "id": "romantico-ao-vivo-henrique-e-juliano",
+    "name": "Romântico - Ao Vivo",
+    "artist": "Henrique & Juliano",
+    "artistId": "henrique-e-juliano",
+    "image": "https://i.scdn.co/image/ab67616d00001e022774b00531d558bc19e12a24",
+    "duration": "3:03",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-saudade.mp3"
+  },
+  {
+    "id": "oh-garota-eu-quero-voce-so-pra-mim-mc-tuto",
+    "name": "Oh Garota Eu Quero Você Só Pra Mim",
+    "artist": "MC Tuto",
+    "artistId": "mc-tuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e02d8bfb4567b1b5e5bc4da915b",
+    "duration": "2:46",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/barbie.mp3"
+  },
+  {
+    "id": "barbie-mc-tuto",
+    "name": "Barbie",
+    "artist": "MC Tuto",
+    "artistId": "mc-tuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e02f412f43fad4c3ffab163287c",
+    "duration": "3:12",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/barbie.mp3"
+  },
+  {
+    "id": "do-job-mc-tuto",
+    "name": "Do Job",
+    "artist": "MC Tuto",
+    "artistId": "mc-tuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e02905f574e927e59ada3fc2c97",
+    "duration": "3:13",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/barbie.mp3"
+  },
+  {
+    "id": "a-danada-me-ligando-mc-tuto",
+    "name": "A Danada Me Ligando",
+    "artist": "MC Tuto",
+    "artistId": "mc-tuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e02dc16c0b3939b95e09076ec5e",
+    "duration": "4:43",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/barbie.mp3"
+  },
+  {
+    "id": "2025-mc-tuto",
+    "name": "2025",
+    "artist": "MC Tuto",
+    "artistId": "mc-tuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e0299ca4be43858f41a3bad9728",
+    "duration": "2:52",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/barbie.mp3"
+  },
+  {
+    "id": "e-ai-como-que-ta-mc-tuto",
+    "name": "E Aí Como Que Tá ?",
+    "artist": "MC Tuto",
+    "artistId": "mc-tuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e02a8e9382ce68ad5d8758bd998",
+    "duration": "2:14",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/barbie.mp3"
+  },
+  {
+    "id": "the-box-medley-funk-2-mc-tuto",
+    "name": "THE BOX MEDLEY FUNK 2",
+    "artist": "MC Tuto",
+    "artistId": "mc-tuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e022d1affc39c1329a4e3138424",
+    "duration": "4:26",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/barbie.mp3"
+  },
+  {
+    "id": "boy-besta-mc-tuto",
+    "name": "Boy Besta",
+    "artist": "MC Tuto",
+    "artistId": "mc-tuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e02320f4a08913b939a8637c301",
+    "duration": "7:04",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/barbie.mp3"
+  },
+  {
+    "id": "vida-de-artista-mc-tuto",
+    "name": "Vida de Artista",
+    "artist": "MC Tuto",
+    "artistId": "mc-tuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e02700a3fcafbd8498c78f16cb0",
+    "duration": "3:16",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/barbie.mp3"
+  },
+  {
+    "id": "mo-fita-mc-tuto",
+    "name": "Mó Fita",
+    "artist": "MC Tuto",
+    "artistId": "mc-tuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e0212d096992d1a94a34672ecd2",
+    "duration": "4:16",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/barbie.mp3"
+  },
+  {
+    "id": "cantada-boba-ao-vivo-jorge-e-mateus",
+    "name": "Cantada Boba - Ao Vivo",
+    "artist": "Jorge & Mateus",
+    "artistId": "jorge-e-mateus",
+    "image": "https://i.scdn.co/image/ab67616d00001e02af41105c5cd91b28f2cf219d",
+    "duration": "3:03",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/cantada-boba.mp3"
+  },
+  {
+    "id": "xonei-jorge-e-mateus",
+    "name": "Xonei",
+    "artist": "Jorge & Mateus",
+    "artistId": "jorge-e-mateus",
+    "image": "https://i.scdn.co/image/ab67616d00001e02af41105c5cd91b28f2cf219d",
+    "duration": "2:34",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/cantada-boba.mp3"
+  },
+  {
+    "id": "havera-sinais-ao-vivo-jorge-e-mateus",
+    "name": "Haverá Sinais - Ao Vivo",
+    "artist": "Jorge & Mateus",
+    "artistId": "jorge-e-mateus",
+    "image": "https://i.scdn.co/image/ab67616d00001e02af41105c5cd91b28f2cf219d",
+    "duration": "3:11",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/cantada-boba.mp3"
+  },
+  {
+    "id": "logo-eu-jorge-e-mateus",
+    "name": "Logo Eu",
+    "artist": "Jorge & Mateus",
+    "artistId": "jorge-e-mateus",
+    "image": "https://i.scdn.co/image/ab67616d00001e02afcda189d3e44b4abefddecb",
+    "duration": "2:35",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/cantada-boba.mp3"
+  },
+  {
+    "id": "amo-noite-e-dia-live-in-sao-paulo-2010-jorge-e-mateus",
+    "name": "Amo Noite E Dia - Live In Sao Paulo / 2010",
+    "artist": "Jorge & Mateus",
+    "artistId": "jorge-e-mateus",
+    "image": "https://i.scdn.co/image/ab67616d00001e028aca7c95468481cf5411060e",
+    "duration": "3:03",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/cantada-boba.mp3"
+  },
+  {
+    "id": "marca-evidente-jorge-e-mateus",
+    "name": "Marca Evidente",
+    "artist": "Jorge & Mateus",
+    "artistId": "jorge-e-mateus",
+    "image": "https://i.scdn.co/image/ab67616d00001e02c0e0704dbc02116c26cfea45",
+    "duration": "3:09",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/cantada-boba.mp3"
+  },
+  {
+    "id": "paredes-ao-vivo-jorge-e-mateus",
+    "name": "Paredes - Ao Vivo",
+    "artist": "Jorge & Mateus",
+    "artistId": "jorge-e-mateus",
+    "image": "https://i.scdn.co/image/ab67616d00001e02d50fbb2113e9d82d0677abce",
+    "duration": "3:04",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/cantada-boba.mp3"
+  },
+  {
+    "id": "anti-amor-ao-vivo-jorge-e-mateus",
+    "name": "Anti Amor - Ao Vivo",
+    "artist": "Jorge & Mateus",
+    "artistId": "jorge-e-mateus",
+    "image": "https://i.scdn.co/image/ab67616d00001e02047ad702243f8d6ff1318fe0",
+    "duration": "2:45",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/cantada-boba.mp3"
+  },
+  {
+    "id": "tem-amor-tem-volta-ao-vivo-jorge-e-mateus",
+    "name": "Tem Amor, Tem Volta - Ao Vivo",
+    "artist": "Jorge & Mateus",
+    "artistId": "jorge-e-mateus",
+    "image": "https://i.scdn.co/image/ab67616d00001e02af41105c5cd91b28f2cf219d",
+    "duration": "2:22",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/cantada-boba.mp3"
+  },
+  {
+    "id": "pra-sempre-com-voce-ao-vivo-jorge-e-mateus",
+    "name": "Pra Sempre Com Você - Ao Vivo",
+    "artist": "Jorge & Mateus",
+    "artistId": "jorge-e-mateus",
+    "image": "https://i.scdn.co/image/ab67616d00001e02d50fbb2113e9d82d0677abce",
+    "duration": "3:27",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/cantada-boba.mp3"
+  },
+  {
+    "id": "ultima-noite-nattan",
+    "name": "Última Noite",
+    "artist": "NATTAN",
+    "artistId": "nattan",
+    "image": "https://i.scdn.co/image/ab67616d00001e0235bc4bc847696d28e2882b16",
+    "duration": "2:37",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-noite.mp3"
+  },
+  {
+    "id": "fechando-o-circo-ao-vivo-nattan",
+    "name": "Fechando o Circo - Ao Vivo",
+    "artist": "NATTAN",
+    "artistId": "nattan",
+    "image": "https://i.scdn.co/image/ab67616d00001e0231f12348a3c599711764f399",
+    "duration": "2:14",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-noite.mp3"
+  },
+  {
+    "id": "amor-na-praia-nattan",
+    "name": "Amor Na Praia",
+    "artist": "NATTAN",
+    "artistId": "nattan",
+    "image": "https://i.scdn.co/image/ab67616d00001e02430015276203dca5020dab68",
+    "duration": "2:36",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-noite.mp3"
+  },
+  {
+    "id": "pega-cabuloso-ao-vivo-em-sao-paulo-nattan",
+    "name": "Pega Cabuloso - Ao Vivo em São Paulo",
+    "artist": "NATTAN",
+    "artistId": "nattan",
+    "image": "https://i.scdn.co/image/ab67616d00001e0235bc4bc847696d28e2882b16",
+    "duration": "2:17",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-noite.mp3"
+  },
+  {
+    "id": "eu-vou-sentar-ao-vivo-em-sao-paulo-nattan",
+    "name": "Eu Vou Sentar - Ao Vivo em São Paulo",
+    "artist": "NATTAN",
+    "artistId": "nattan",
+    "image": "https://i.scdn.co/image/ab67616d00001e0235bc4bc847696d28e2882b16",
+    "duration": "2:34",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-noite.mp3"
+  },
+  {
+    "id": "gata-barbie-nattan",
+    "name": "Gata - Barbie",
+    "artist": "NATTAN",
+    "artistId": "nattan",
+    "image": "https://i.scdn.co/image/ab67616d00001e0274345b842e1757d896e17efc",
+    "duration": "3:05",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-noite.mp3"
+  },
+  {
+    "id": "love-gostosinho-ao-vivo-nattan",
+    "name": "Love Gostosinho - Ao Vivo",
+    "artist": "NATTAN",
+    "artistId": "nattan",
+    "image": "https://i.scdn.co/image/ab67616d00001e02d5356fc9a130d1aba8ed8529",
+    "duration": "2:43",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-noite.mp3"
+  },
+  {
+    "id": "morena-nattan",
+    "name": "Morena",
+    "artist": "NATTAN",
+    "artistId": "nattan",
+    "image": "https://i.scdn.co/image/ab67616d00001e02e4393f87095008e8108c27aa",
+    "duration": "2:59",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-noite.mp3"
+  },
+  {
+    "id": "medley-canoa-putaria-no-escuro-menina-do-job-escada-do-predio-mal-caminho-pede-que-eu-te-dou-nattan",
+    "name": "Medley Canoa - Putaria no Escuro / Menina do Job / Escada do Prédio / Mal Caminho / Pede Que eu Te Dou",
+    "artist": "NATTAN",
+    "artistId": "nattan",
+    "image": "https://i.scdn.co/image/ab67616d00001e0233b914605980a1bd62e540a0",
+    "duration": "6:07",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-noite.mp3"
+  },
+  {
+    "id": "copo-americano-ao-vivo-nattan",
+    "name": "Copo Americano - Ao Vivo",
+    "artist": "NATTAN",
+    "artistId": "nattan",
+    "image": "https://i.scdn.co/image/ab67616d00001e0281311177234ecc9aa518cbcc",
+    "duration": "2:23",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ultima-noite.mp3"
+  },
+  {
+    "id": "coracao-partido-corazon-partio-ao-vivo-grupo-menos-e-mais",
+    "name": "Coração Partido (Corazón Partío) - Ao Vivo",
+    "artist": "Grupo Menos É Mais",
+    "artistId": "grupo-menos-e-mais",
+    "image": "https://i.scdn.co/image/ab67616d00001e025645e61562deebdda78755b6",
+    "duration": "3:15",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/adorei.mp3"
+  },
+  {
+    "id": "nada-com-nada-ao-vivo-grupo-menos-e-mais",
+    "name": "Nada Com Nada - Ao Vivo",
+    "artist": "Grupo Menos É Mais",
+    "artistId": "grupo-menos-e-mais",
+    "image": "https://i.scdn.co/image/ab67616d00001e02d2fc1ee38f06c4c760380925",
+    "duration": "2:41",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/adorei.mp3"
+  },
+  {
+    "id": "lapada-dela-ao-vivo-grupo-menos-e-mais",
+    "name": "Lapada Dela - Ao Vivo",
+    "artist": "Grupo Menos É Mais",
+    "artistId": "grupo-menos-e-mais",
+    "image": "https://i.scdn.co/image/ab67616d00001e0251e655c934f5bed04f867335",
+    "duration": "2:39",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/adorei.mp3"
+  },
+  {
+    "id": "vitamina-c-ao-vivo-grupo-menos-e-mais",
+    "name": "Vitamina C - Ao Vivo",
+    "artist": "Grupo Menos É Mais",
+    "artistId": "grupo-menos-e-mais",
+    "image": "https://i.scdn.co/image/ab67616d00001e02bff274fbb1ae44381674a053",
+    "duration": "2:34",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/adorei.mp3"
+  },
+  {
+    "id": "amizade-com-ex-ao-vivo-grupo-menos-e-mais",
+    "name": "Amizade Com Ex - Ao Vivo",
+    "artist": "Grupo Menos É Mais",
+    "artistId": "grupo-menos-e-mais",
+    "image": "https://i.scdn.co/image/ab67616d00001e02625ae5aac6877af40cbe60a3",
+    "duration": "2:54",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/adorei.mp3"
+  },
+  {
+    "id": "matadinha-de-saudade-ao-vivo-grupo-menos-e-mais",
+    "name": "Matadinha De Saudade - Ao Vivo",
+    "artist": "Grupo Menos É Mais",
+    "artistId": "grupo-menos-e-mais",
+    "image": "https://i.scdn.co/image/ab67616d00001e026610a107e9ea9ed0b1a496af",
+    "duration": "2:56",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/adorei.mp3"
+  },
+  {
+    "id": "pot-pourri-melhor-eu-ir-ligando-os-fatos-sonho-de-amor-deixa-eu-te-querer-ao-vivo-grupo-menos-e-mais",
+    "name": "Pot-Pourri: Melhor Eu Ir / Ligando Os Fatos / Sonho de Amor / Deixa Eu Te Querer - Ao Vivo",
+    "artist": "Grupo Menos É Mais",
+    "artistId": "grupo-menos-e-mais",
+    "image": "https://i.scdn.co/image/ab67616d00001e02b548a20a597a88b29932513b",
+    "duration": "8:41",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/adorei.mp3"
+  },
+  {
+    "id": "bebe-e-vem-me-procurar-quem-ama-sente-saudade-ao-vivo-grupo-menos-e-mais",
+    "name": "Bebe e Vem Me Procurar / Quem Ama Sente Saudade (Ao Vivo)",
+    "artist": "Grupo Menos É Mais",
+    "artistId": "grupo-menos-e-mais",
+    "image": "https://i.scdn.co/image/ab67616d00001e0247955b951c6a89e1e5a6777a",
+    "duration": "3:36",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/adorei.mp3"
+  },
+  {
+    "id": "adorei-grupo-menos-e-mais",
+    "name": "Adorei",
+    "artist": "Grupo Menos É Mais",
+    "artistId": "grupo-menos-e-mais",
+    "image": "https://i.scdn.co/image/ab67616d00001e02f8d7d1ab89742bc023f6fe2f",
+    "duration": "2:59",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/adorei.mp3"
+  },
+  {
+    "id": "jejum-de-amor-caixa-postal-vida-vazia-ao-vivo-grupo-menos-e-mais",
+    "name": "Jejum de Amor / Caixa Postal / Vida Vazia - Ao Vivo",
+    "artist": "Grupo Menos É Mais",
+    "artistId": "grupo-menos-e-mais",
+    "image": "https://i.scdn.co/image/ab67616d00001e025645e61562deebdda78755b6",
+    "duration": "5:11",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/adorei.mp3"
+  },
+  {
+    "id": "amizade-com-ex-ao-vivo-ze-neto-e-cristiano",
+    "name": "Amizade Com Ex - Ao Vivo",
+    "artist": "Zé Neto & Cristiano",
+    "artistId": "ze-neto-e-cristiano",
+    "image": "https://i.scdn.co/image/ab67616d00001e02625ae5aac6877af40cbe60a3",
+    "duration": "2:54",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/amizade-com-ex.mp3"
+  },
+  {
+    "id": "barulho-do-foguete-ao-vivo-ze-neto-e-cristiano",
+    "name": "Barulho Do Foguete - Ao Vivo",
+    "artist": "Zé Neto & Cristiano",
+    "artistId": "ze-neto-e-cristiano",
+    "image": "https://i.scdn.co/image/ab67616d00001e0239833b5940945cf013e8406c",
+    "duration": "2:13",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/amizade-com-ex.mp3"
+  },
+  {
+    "id": "pulando-o-muro-ao-vivo-ze-neto-e-cristiano",
+    "name": "Pulando o Muro - Ao Vivo",
+    "artist": "Zé Neto & Cristiano",
+    "artistId": "ze-neto-e-cristiano",
+    "image": "https://i.scdn.co/image/ab67616d00001e02c4796946a89b9ca6c525fd65",
+    "duration": "2:32",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/amizade-com-ex.mp3"
+  },
+  {
+    "id": "sombra-desconhecida-ao-vivo-ze-neto-e-cristiano",
+    "name": "Sombra Desconhecida - Ao Vivo",
+    "artist": "Zé Neto & Cristiano",
+    "artistId": "ze-neto-e-cristiano",
+    "image": "https://i.scdn.co/image/ab67616d00001e02a2248f44da4d5fa4cd2647dc",
+    "duration": "2:40",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/amizade-com-ex.mp3"
+  },
+  {
+    "id": "deu-moral-ao-vivo-ze-neto-e-cristiano",
+    "name": "Deu Moral - Ao Vivo",
+    "artist": "Zé Neto & Cristiano",
+    "artistId": "ze-neto-e-cristiano",
+    "image": "https://i.scdn.co/image/ab67616d00001e0273f044b863be0033982cd767",
+    "duration": "2:02",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/amizade-com-ex.mp3"
+  },
+  {
+    "id": "notificacao-preferida-ao-vivo-ze-neto-e-cristiano",
+    "name": "Notificação Preferida - Ao Vivo",
+    "artist": "Zé Neto & Cristiano",
+    "artistId": "ze-neto-e-cristiano",
+    "image": "https://i.scdn.co/image/ab67616d00001e02ff93ff99ca25cbd3607247bb",
+    "duration": "3:02",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/amizade-com-ex.mp3"
+  },
+  {
+    "id": "foi-intenso-ao-vivo-ze-neto-e-cristiano",
+    "name": "Foi Intenso - Ao Vivo",
+    "artist": "Zé Neto & Cristiano",
+    "artistId": "ze-neto-e-cristiano",
+    "image": "https://i.scdn.co/image/ab67616d00001e0273f044b863be0033982cd767",
+    "duration": "2:12",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/amizade-com-ex.mp3"
+  },
+  {
+    "id": "largado-as-tracas-ao-vivo-ze-neto-e-cristiano",
+    "name": "Largado Às Traças - Ao Vivo",
+    "artist": "Zé Neto & Cristiano",
+    "artistId": "ze-neto-e-cristiano",
+    "image": "https://i.scdn.co/image/ab67616d00001e02ff93ff99ca25cbd3607247bb",
+    "duration": "3:54",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/amizade-com-ex.mp3"
+  },
+  {
+    "id": "amigo-taxista-ze-neto-e-cristiano",
+    "name": "Amigo Taxista",
+    "artist": "Zé Neto & Cristiano",
+    "artistId": "ze-neto-e-cristiano",
+    "image": "https://i.scdn.co/image/ab67616d00001e02eb1117ed6a411587785d7ae4",
+    "duration": "3:17",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/amizade-com-ex.mp3"
+  },
+  {
+    "id": "oi-balde-ao-vivo-ze-neto-e-cristiano",
+    "name": "Oi Balde - Ao Vivo",
+    "artist": "Zé Neto & Cristiano",
+    "artistId": "ze-neto-e-cristiano",
+    "image": "https://i.scdn.co/image/ab67616d00001e0239833b5940945cf013e8406c",
+    "duration": "2:39",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/amizade-com-ex.mp3"
+  },
+  {
+    "id": "universo-matheus-e-kauan",
+    "name": "Universo",
+    "artist": "Matheus & Kauan",
+    "artistId": "matheus-e-kauan",
+    "image": "https://i.scdn.co/image/ab67616d00001e02489e68ca16ec1777e954bdb9",
+    "duration": "3:10",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/universo.mp3"
+  },
+  {
+    "id": "cronometro-ao-vivo-matheus-e-kauan",
+    "name": "Cronômetro - Ao Vivo",
+    "artist": "Matheus & Kauan",
+    "artistId": "matheus-e-kauan",
+    "image": "https://i.scdn.co/image/ab67616d00001e0213fd8e80d5b8fc0936cf9cc6",
+    "duration": "2:45",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/universo.mp3"
+  },
+  {
+    "id": "triplex-ao-vivo-matheus-e-kauan",
+    "name": "Triplex - Ao Vivo",
+    "artist": "Matheus & Kauan",
+    "artistId": "matheus-e-kauan",
+    "image": "https://i.scdn.co/image/ab67616d00001e02216f5c1f9c0923ed13f5b2c8",
+    "duration": "2:58",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/universo.mp3"
+  },
+  {
+    "id": "me-ama-mesmo-ao-vivo-matheus-e-kauan",
+    "name": "Me Ama Mesmo - Ao Vivo",
+    "artist": "Matheus & Kauan",
+    "artistId": "matheus-e-kauan",
+    "image": "https://i.scdn.co/image/ab67616d00001e02616d92fbae47d54b05897623",
+    "duration": "3:01",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/universo.mp3"
+  },
+  {
+    "id": "ilusao-de-otica-ao-vivo-matheus-e-kauan",
+    "name": "Ilusão De Ótica - Ao Vivo",
+    "artist": "Matheus & Kauan",
+    "artistId": "matheus-e-kauan",
+    "image": "https://i.scdn.co/image/ab67616d00001e0284bc28fabab28025e3d6a98c",
+    "duration": "2:59",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/universo.mp3"
+  },
+  {
+    "id": "quarta-cadeira-ao-vivo-matheus-e-kauan",
+    "name": "Quarta Cadeira - Ao Vivo",
+    "artist": "Matheus & Kauan",
+    "artistId": "matheus-e-kauan",
+    "image": "https://i.scdn.co/image/ab67616d00001e029135c41b1da1eecd682c4dc6",
+    "duration": "3:44",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/universo.mp3"
+  },
+  {
+    "id": "aham-ao-vivo-matheus-e-kauan",
+    "name": "Aham - Ao Vivo",
+    "artist": "Matheus & Kauan",
+    "artistId": "matheus-e-kauan",
+    "image": "https://i.scdn.co/image/ab67616d00001e028a730a04d2bd719ebf688110",
+    "duration": "2:29",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/universo.mp3"
+  },
+  {
+    "id": "vou-ter-que-superar-ao-vivo-matheus-e-kauan",
+    "name": "Vou Ter Que Superar - Ao Vivo",
+    "artist": "Matheus & Kauan",
+    "artistId": "matheus-e-kauan",
+    "image": "https://i.scdn.co/image/ab67616d00001e029135c41b1da1eecd682c4dc6",
+    "duration": "3:09",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/universo.mp3"
+  },
+  {
+    "id": "decide-ai-na-praia-ao-vivo-matheus-e-kauan",
+    "name": "Decide Aí - Na Praia / Ao Vivo",
+    "artist": "Matheus & Kauan",
+    "artistId": "matheus-e-kauan",
+    "image": "https://i.scdn.co/image/ab67616d00001e027d96c3456ae2572847148954",
+    "duration": "2:42",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/universo.mp3"
+  },
+  {
+    "id": "sogra-ao-vivo-matheus-e-kauan",
+    "name": "SOGRA - Ao Vivo",
+    "artist": "Matheus & Kauan",
+    "artistId": "matheus-e-kauan",
+    "image": "https://i.scdn.co/image/ab67616d00001e02971d3cfd684cdda409b2fd0e",
+    "duration": "2:47",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/universo.mp3"
+  },
+  {
+    "id": "oh-garota-eu-quero-voce-so-pra-mim-oruam",
+    "name": "Oh Garota Eu Quero Você Só Pra Mim",
+    "artist": "Oruam",
+    "artistId": "oruam",
+    "image": "https://i.scdn.co/image/ab67616d00001e02d8bfb4567b1b5e5bc4da915b",
+    "duration": "2:46",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/oh-garota.mp3"
+  },
+  {
+    "id": "diz-ai-qual-e-o-plano-oruam",
+    "name": "Diz Aí Qual é o Plano?",
+    "artist": "Oruam",
+    "artistId": "oruam",
+    "image": "https://i.scdn.co/image/ab67616d00001e022641dabf71490db793d28b40",
+    "duration": "11:43",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/oh-garota.mp3"
+  },
+  {
+    "id": "role-na-favela-de-nave-oruam",
+    "name": "Rolé na Favela de Nave",
+    "artist": "Oruam",
+    "artistId": "oruam",
+    "image": "https://i.scdn.co/image/ab67616d00001e02f860aaca835fcec2e6a79449",
+    "duration": "3:12",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/oh-garota.mp3"
+  },
+  {
+    "id": "horas-iguais-oruam",
+    "name": "Horas Iguais",
+    "artist": "Oruam",
+    "artistId": "oruam",
+    "image": "https://i.scdn.co/image/ab67616d00001e02498d6200d0dc31e20ad696dd",
+    "duration": "4:06",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/oh-garota.mp3"
+  },
+  {
+    "id": "poesia-acustica-13-oruam",
+    "name": "Poesia Acústica 13",
+    "artist": "Oruam",
+    "artistId": "oruam",
+    "image": "https://i.scdn.co/image/ab67616d00001e029fe1c4dea8fdbb452b66b271",
+    "duration": "10:28",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/oh-garota.mp3"
+  },
+  {
+    "id": "sereia-oruam",
+    "name": "Sereia",
+    "artist": "Oruam",
+    "artistId": "oruam",
+    "image": "https://i.scdn.co/image/ab67616d00001e02e41fa5b33e0b7829d79f3a1a",
+    "duration": "4:54",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/oh-garota.mp3"
+  },
+  {
+    "id": "ninguem-deu-nada-pra-nos-oruam",
+    "name": "Ninguém Deu Nada pra Nós",
+    "artist": "Oruam",
+    "artistId": "oruam",
+    "image": "https://i.scdn.co/image/ab67616d00001e02d80ab0f7ef4e3f2b8d4666ae",
+    "duration": "3:12",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/oh-garota.mp3"
+  },
+  {
+    "id": "poesia-acustica-15-oruam",
+    "name": "Poesia Acústica 15",
+    "artist": "Oruam",
+    "artistId": "oruam",
+    "image": "https://i.scdn.co/image/ab67616d00001e029fe1c4dea8fdbb452b66b271",
+    "duration": "11:20",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/oh-garota.mp3"
+  },
+  {
+    "id": "para-de-mentir-oruam",
+    "name": "Para de Mentir",
+    "artist": "Oruam",
+    "artistId": "oruam",
+    "image": "https://i.scdn.co/image/ab67616d00001e02011ebdf7237a1ad220a23f13",
+    "duration": "4:14",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/oh-garota.mp3"
+  },
+  {
+    "id": "papo-de-agustinho-oruam",
+    "name": "Papo de Agustinho",
+    "artist": "Oruam",
+    "artistId": "oruam",
+    "image": "https://i.scdn.co/image/ab67616d00001e02e466cf38272114ec6cb18c51",
+    "duration": "2:53",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/oh-garota.mp3"
+  },
+  {
+    "id": "peca-intima-murilo-huff",
+    "name": "Peça Íntima",
+    "artist": "Murilo Huff",
+    "artistId": "murilo-huff",
+    "image": "https://i.scdn.co/image/ab67616d00001e02758869a0a0c15010dae72426",
+    "duration": "2:49",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/peca-intima.mp3"
+  },
+  {
+    "id": "me-caiu-tao-bem-ao-vivo-murilo-huff",
+    "name": "Me Caiu Tão Bem - Ao Vivo",
+    "artist": "Murilo Huff",
+    "artistId": "murilo-huff",
+    "image": "https://i.scdn.co/image/ab67616d00001e02c61b4691d0ba09631399ffd3",
+    "duration": "2:36",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/peca-intima.mp3"
+  },
+  {
+    "id": "pula-fora-ao-vivo-murilo-huff",
+    "name": "Pula Fora - Ao Vivo",
+    "artist": "Murilo Huff",
+    "artistId": "murilo-huff",
+    "image": "https://i.scdn.co/image/ab67616d00001e024c8656adecdb34cdbd119617",
+    "duration": "2:29",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/peca-intima.mp3"
+  },
+  {
+    "id": "se-eu-nao-te-amasse-tanto-assim-agora-me-apaixonei-pela-pessoa-errada-ao-vivo-murilo-huff",
+    "name": "Se Eu Não Te Amasse Tanto Assim / Agora / Me Apaixonei Pela Pessoa Errada - Ao Vivo",
+    "artist": "Murilo Huff",
+    "artistId": "murilo-huff",
+    "image": "https://i.scdn.co/image/ab67616d00001e021b390eda1e4ed3e1528d8cb7",
+    "duration": "5:10",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/peca-intima.mp3"
+  },
+  {
+    "id": "voce-me-vira-a-cabeca-na-sua-estante-ausencia-ao-vivo-murilo-huff",
+    "name": "Você Me Vira A Cabeça / Na Sua Estante / Ausência - Ao Vivo",
+    "artist": "Murilo Huff",
+    "artistId": "murilo-huff",
+    "image": "https://i.scdn.co/image/ab67616d00001e021b390eda1e4ed3e1528d8cb7",
+    "duration": "5:28",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/peca-intima.mp3"
+  },
+  {
+    "id": "dois-enganados-murilo-huff",
+    "name": "Dois Enganados",
+    "artist": "Murilo Huff",
+    "artistId": "murilo-huff",
+    "image": "https://i.scdn.co/image/ab67616d00001e02f780a237b116b5decb468d75",
+    "duration": "2:52",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/peca-intima.mp3"
+  },
+  {
+    "id": "anestesiado-ao-vivo-murilo-huff",
+    "name": "Anestesiado - Ao Vivo",
+    "artist": "Murilo Huff",
+    "artistId": "murilo-huff",
+    "image": "https://i.scdn.co/image/ab67616d00001e02e16b9a0cfbb3d7259ed01b27",
+    "duration": "2:52",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/peca-intima.mp3"
+  },
+  {
+    "id": "falta-de-que-murilo-huff",
+    "name": "FALTA DE QUÊ?",
+    "artist": "Murilo Huff",
+    "artistId": "murilo-huff",
+    "image": "https://i.scdn.co/image/ab67616d00001e024f661bf90b04b29935a931a1",
+    "duration": "2:32",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/peca-intima.mp3"
+  },
+  {
+    "id": "pior-e-te-perder-dois-memorias-ao-vivo-murilo-huff",
+    "name": "Pior é Te Perder / Dois / Memórias - Ao Vivo",
+    "artist": "Murilo Huff",
+    "artistId": "murilo-huff",
+    "image": "https://i.scdn.co/image/ab67616d00001e021b390eda1e4ed3e1528d8cb7",
+    "duration": "5:16",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/peca-intima.mp3"
+  },
+  {
+    "id": "disk-recaida-ao-vivo-murilo-huff",
+    "name": "Disk Recaída - Ao Vivo",
+    "artist": "Murilo Huff",
+    "artistId": "murilo-huff",
+    "image": "https://i.scdn.co/image/ab67616d00001e02462239ad51bf390607c6854f",
+    "duration": "2:37",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/peca-intima.mp3"
+  },
+  {
+    "id": "mentirosa-ao-vivo-hugo-e-guilherme",
+    "name": "Mentirosa - Ao Vivo",
+    "artist": "Hugo & Guilherme",
+    "artistId": "hugo-e-guilherme",
+    "image": "https://i.scdn.co/image/ab67616d00001e02e295ee75598a12d933800298",
+    "duration": "2:45",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/mentirosa.mp3"
+  },
+  {
+    "id": "namora-ela-ao-vivo-hugo-e-guilherme",
+    "name": "Namora Ela - Ao Vivo",
+    "artist": "Hugo & Guilherme",
+    "artistId": "hugo-e-guilherme",
+    "image": "https://i.scdn.co/image/ab67616d00001e02cff9134ad2ce6516f50e8e31",
+    "duration": "2:37",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/mentirosa.mp3"
+  },
+  {
+    "id": "o-meu-coracao-em-suas-maos-colgando-en-tu-manos-ao-vivo-hugo-e-guilherme",
+    "name": "O Meu Coração Em Suas Mãos (Colgando en tu manos) - Ao Vivo",
+    "artist": "Hugo & Guilherme",
+    "artistId": "hugo-e-guilherme",
+    "image": "https://i.scdn.co/image/ab67616d00001e02cc97936e407973a912dd75cb",
+    "duration": "3:24",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/mentirosa.mp3"
+  },
+  {
+    "id": "pula-fora-ao-vivo-hugo-e-guilherme",
+    "name": "Pula Fora - Ao Vivo",
+    "artist": "Hugo & Guilherme",
+    "artistId": "hugo-e-guilherme",
+    "image": "https://i.scdn.co/image/ab67616d00001e024c8656adecdb34cdbd119617",
+    "duration": "2:29",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/mentirosa.mp3"
+  },
+  {
+    "id": "1-minuto-ao-vivo-hugo-e-guilherme",
+    "name": "1 Minuto - Ao Vivo",
+    "artist": "Hugo & Guilherme",
+    "artistId": "hugo-e-guilherme",
+    "image": "https://i.scdn.co/image/ab67616d00001e02ca0a5889a7c1110f9654607b",
+    "duration": "2:38",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/mentirosa.mp3"
+  },
+  {
+    "id": "morena-de-goiania-ao-vivo-hugo-e-guilherme",
+    "name": "Morena De Goiânia - Ao Vivo",
+    "artist": "Hugo & Guilherme",
+    "artistId": "hugo-e-guilherme",
+    "image": "https://i.scdn.co/image/ab67616d00001e0278b03b7534ce5a81046d36da",
+    "duration": "2:46",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/mentirosa.mp3"
+  },
+  {
+    "id": "vazou-na-braquiara-ao-vivo-hugo-e-guilherme",
+    "name": "Vazou Na Braquiara - Ao Vivo",
+    "artist": "Hugo & Guilherme",
+    "artistId": "hugo-e-guilherme",
+    "image": "https://i.scdn.co/image/ab67616d00001e0278b03b7534ce5a81046d36da",
+    "duration": "2:44",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/mentirosa.mp3"
+  },
+  {
+    "id": "imagina-ao-vivo-hugo-e-guilherme",
+    "name": "Imagina - Ao Vivo",
+    "artist": "Hugo & Guilherme",
+    "artistId": "hugo-e-guilherme",
+    "image": "https://i.scdn.co/image/ab67616d00001e02cc97936e407973a912dd75cb",
+    "duration": "3:19",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/mentirosa.mp3"
+  },
+  {
+    "id": "pior-e-te-perder-dois-memorias-ao-vivo-hugo-e-guilherme",
+    "name": "Pior é Te Perder / Dois / Memórias - Ao Vivo",
+    "artist": "Hugo & Guilherme",
+    "artistId": "hugo-e-guilherme",
+    "image": "https://i.scdn.co/image/ab67616d00001e021b390eda1e4ed3e1528d8cb7",
+    "duration": "5:16",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/mentirosa.mp3"
+  },
+  {
+    "id": "mal-feito-ao-vivo-hugo-e-guilherme",
+    "name": "Mal Feito - Ao Vivo",
+    "artist": "Hugo & Guilherme",
+    "artistId": "hugo-e-guilherme",
+    "image": "https://i.scdn.co/image/ab67616d00001e02589da421f5679c437c3f6b63",
+    "duration": "2:57",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/mentirosa.mp3"
+  },
+  {
+    "id": "malvadinho-mc-luuky",
+    "name": "Malvadinho",
+    "artist": "MC LUUKY",
+    "artistId": "mc-luuky",
+    "image": "https://i.scdn.co/image/ab67616d00001e023c4401cf203d79e03976be97",
+    "duration": "2:00",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/malvadinho.mp3"
+  },
+  {
+    "id": "300-no-7-mc-luuky",
+    "name": "300 no 7",
+    "artist": "MC LUUKY",
+    "artistId": "mc-luuky",
+    "image": "https://i.scdn.co/image/ab67616d00001e027bb613913eb23bdea44fe255",
+    "duration": "3:15",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/malvadinho.mp3"
+  },
+  {
+    "id": "mo-fita-mc-luuky",
+    "name": "Mó Fita",
+    "artist": "MC LUUKY",
+    "artistId": "mc-luuky",
+    "image": "https://i.scdn.co/image/ab67616d00001e0212d096992d1a94a34672ecd2",
+    "duration": "4:16",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/malvadinho.mp3"
+  },
+  {
+    "id": "nem-ligo-pro-amor-mc-luuky",
+    "name": "Nem Ligo Pro Amor",
+    "artist": "MC LUUKY",
+    "artistId": "mc-luuky",
+    "image": "https://i.scdn.co/image/ab67616d00001e023c4401cf203d79e03976be97",
+    "duration": "2:44",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/malvadinho.mp3"
+  },
+  {
+    "id": "vou-passar-gelinho-mc-luuky",
+    "name": "Vou Passar Gelinho",
+    "artist": "MC LUUKY",
+    "artistId": "mc-luuky",
+    "image": "https://i.scdn.co/image/ab67616d00001e02ae79921170b53d5ee1a6620f",
+    "duration": "2:22",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/malvadinho.mp3"
+  },
+  {
+    "id": "sempre-na-simplicidade-mc-luuky",
+    "name": "Sempre na Simplicidade",
+    "artist": "MC LUUKY",
+    "artistId": "mc-luuky",
+    "image": "https://i.scdn.co/image/ab67616d00001e023c4401cf203d79e03976be97",
+    "duration": "5:00",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/malvadinho.mp3"
+  },
+  {
+    "id": "so-menina-linda-mc-luuky",
+    "name": "Só Menina Linda",
+    "artist": "MC LUUKY",
+    "artistId": "mc-luuky",
+    "image": "https://i.scdn.co/image/ab67616d00001e023c4401cf203d79e03976be97",
+    "duration": "8:10",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/malvadinho.mp3"
+  },
+  {
+    "id": "desacato-mc-luuky",
+    "name": "Desacato",
+    "artist": "MC LUUKY",
+    "artistId": "mc-luuky",
+    "image": "https://i.scdn.co/image/ab67616d00001e023c4401cf203d79e03976be97",
+    "duration": "7:18",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/malvadinho.mp3"
+  },
+  {
+    "id": "the-box-medley-funk-4-mc-luuky",
+    "name": "THE BOX MEDLEY FUNK 4",
+    "artist": "MC LUUKY",
+    "artistId": "mc-luuky",
+    "image": "https://i.scdn.co/image/ab67616d00001e021caaf0b2d235f200990fc7ad",
+    "duration": "4:54",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/malvadinho.mp3"
+  },
+  {
+    "id": "deixa-o-cavalo-correr-mc-luuky",
+    "name": "Deixa o Cavalo Correr",
+    "artist": "MC LUUKY",
+    "artistId": "mc-luuky",
+    "image": "https://i.scdn.co/image/ab67616d00001e02a6967475e3ee7d2ed48381fb",
+    "duration": "6:29",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/malvadinho.mp3"
+  },
+  {
+    "id": "copia-proibida-leo-foguete",
+    "name": "Cópia Proibida",
+    "artist": "Léo Foguete",
+    "artistId": "leo-foguete",
+    "image": "https://i.scdn.co/image/ab67616d00001e02cadc0764596a80c6fd2c4b8c",
+    "duration": "2:39",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/um-palmo.mp3"
+  },
+  {
+    "id": "ultima-noite-solo-leo-foguete",
+    "name": "Última Noite - Solo",
+    "artist": "Léo Foguete",
+    "artistId": "leo-foguete",
+    "image": "https://i.scdn.co/image/ab67616d00001e02cadc0764596a80c6fd2c4b8c",
+    "duration": "2:34",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/um-palmo.mp3"
+  },
+  {
+    "id": "um-palmo-ao-vivo-leo-foguete",
+    "name": "UM PALMO - Ao Vivo",
+    "artist": "Léo Foguete",
+    "artistId": "leo-foguete",
+    "image": "https://i.scdn.co/image/ab67616d00001e02971d3cfd684cdda409b2fd0e",
+    "duration": "2:18",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/um-palmo.mp3"
+  },
+  {
+    "id": "ultima-noite-leo-foguete",
+    "name": "Última Noite",
+    "artist": "Léo Foguete",
+    "artistId": "leo-foguete",
+    "image": "https://i.scdn.co/image/ab67616d00001e0235bc4bc847696d28e2882b16",
+    "duration": "2:37",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/um-palmo.mp3"
+  },
+  {
+    "id": "sem-voce-leo-foguete",
+    "name": "Sem Você",
+    "artist": "Léo Foguete",
+    "artistId": "leo-foguete",
+    "image": "https://i.scdn.co/image/ab67616d00001e02c654c27a61041f4ba5dc228e",
+    "duration": "2:22",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/um-palmo.mp3"
+  },
+  {
+    "id": "inconfiavel-leo-foguete",
+    "name": "Inconfiável",
+    "artist": "Léo Foguete",
+    "artistId": "leo-foguete",
+    "image": "https://i.scdn.co/image/ab67616d00001e02cadc0764596a80c6fd2c4b8c",
+    "duration": "2:27",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/um-palmo.mp3"
+  },
+  {
+    "id": "cabelo-de-sol-leo-foguete",
+    "name": "Cabelo de Sol",
+    "artist": "Léo Foguete",
+    "artistId": "leo-foguete",
+    "image": "https://i.scdn.co/image/ab67616d00001e02cadc0764596a80c6fd2c4b8c",
+    "duration": "2:56",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/um-palmo.mp3"
+  },
+  {
+    "id": "obrigado-deus-leo-foguete",
+    "name": "Obrigado Deus",
+    "artist": "Léo Foguete",
+    "artistId": "leo-foguete",
+    "image": "https://i.scdn.co/image/ab67616d00001e02cadc0764596a80c6fd2c4b8c",
+    "duration": "2:25",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/um-palmo.mp3"
+  },
+  {
+    "id": "morena-avela-leo-foguete",
+    "name": "Morena Avelã",
+    "artist": "Léo Foguete",
+    "artistId": "leo-foguete",
+    "image": "https://i.scdn.co/image/ab67616d00001e02cadc0764596a80c6fd2c4b8c",
+    "duration": "2:13",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/um-palmo.mp3"
+  },
+  {
+    "id": "a-distancia-ta-maltratando-leo-foguete",
+    "name": "A Distância Tá Maltratando",
+    "artist": "Léo Foguete",
+    "artistId": "leo-foguete",
+    "image": "https://i.scdn.co/image/ab67616d00001e02cadc0764596a80c6fd2c4b8c",
+    "duration": "2:40",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/um-palmo.mp3"
+  },
+  {
+    "id": "a-noite-la-notte-ao-vivo-gusttavo-lima",
+    "name": "A Noite (La Notte) - Ao Vivo",
+    "artist": "Gusttavo Lima",
+    "artistId": "gusttavo-lima",
+    "image": "https://i.scdn.co/image/ab67616d00001e028fb74b037de7c899f12ed199",
+    "duration": "3:21",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/embaixador.mp3"
+  },
+  {
+    "id": "embaixador-mae-gusttavo-lima",
+    "name": "Embaixador (Mãe)",
+    "artist": "Gusttavo Lima",
+    "artistId": "gusttavo-lima",
+    "image": "https://i.scdn.co/image/ab67616d00001e02376d7c9f79569d0a24db5c53",
+    "duration": "3:07",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/embaixador.mp3"
+  },
+  {
+    "id": "morar-nesse-motel-gusttavo-lima",
+    "name": "Morar Nesse Motel",
+    "artist": "Gusttavo Lima",
+    "artistId": "gusttavo-lima",
+    "image": "https://i.scdn.co/image/ab67616d00001e028fb74b037de7c899f12ed199",
+    "duration": "3:07",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/embaixador.mp3"
+  },
+  {
+    "id": "balada-ao-vivo-gusttavo-lima",
+    "name": "Balada - Ao Vivo",
+    "artist": "Gusttavo Lima",
+    "artistId": "gusttavo-lima",
+    "image": "https://i.scdn.co/image/ab67616d00001e025840f88453448723ce907a53",
+    "duration": "3:21",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/embaixador.mp3"
+  },
+  {
+    "id": "a-noite-feat-gusttavo-lima-gusttavo-lima",
+    "name": "A Noite (feat. Gusttavo Lima)",
+    "artist": "Gusttavo Lima",
+    "artistId": "gusttavo-lima",
+    "image": "https://i.scdn.co/image/ab67616d00001e0200fdf13c7847364bc106a640",
+    "duration": "2:45",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/embaixador.mp3"
+  },
+  {
+    "id": "canudinho-ao-vivo-gusttavo-lima",
+    "name": "Canudinho - Ao Vivo",
+    "artist": "Gusttavo Lima",
+    "artistId": "gusttavo-lima",
+    "image": "https://i.scdn.co/image/ab67616d00001e0278a62cd11c719962d1d36aba",
+    "duration": "2:04",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/embaixador.mp3"
+  },
+  {
+    "id": "desejo-imortal-it-must-have-been-love-ao-vivo-gusttavo-lima",
+    "name": "Desejo Imortal (It Must Have Been Love) - Ao Vivo",
+    "artist": "Gusttavo Lima",
+    "artistId": "gusttavo-lima",
+    "image": "https://i.scdn.co/image/ab67616d00001e02a028f7cac4c091981f87e669",
+    "duration": "3:04",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/embaixador.mp3"
+  },
+  {
+    "id": "tocando-em-frente-ao-vivo-gusttavo-lima",
+    "name": "Tocando Em Frente - Ao Vivo",
+    "artist": "Gusttavo Lima",
+    "artistId": "gusttavo-lima",
+    "image": "https://i.scdn.co/image/ab67616d00001e0249e34499a2fe0834f879ac18",
+    "duration": "3:08",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/embaixador.mp3"
+  },
+  {
+    "id": "mala-dos-porta-mala-ao-vivo-gusttavo-lima",
+    "name": "Mala dos Porta-Mala - Ao Vivo",
+    "artist": "Gusttavo Lima",
+    "artistId": "gusttavo-lima",
+    "image": "https://i.scdn.co/image/ab67616d00001e0278a62cd11c719962d1d36aba",
+    "duration": "2:33",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/embaixador.mp3"
+  },
+  {
+    "id": "termina-comigo-antes-gusttavo-lima",
+    "name": "Termina Comigo Antes",
+    "artist": "Gusttavo Lima",
+    "artistId": "gusttavo-lima",
+    "image": "https://i.scdn.co/image/ab67616d00001e02ab7c9976c44bfbe90f93dbdc",
+    "duration": "3:07",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/embaixador.mp3"
+  },
+  {
+    "id": "fui-mlk-nilo",
+    "name": "Fui Mlk",
+    "artist": "Nilo",
+    "artistId": "nilo",
+    "image": "https://i.scdn.co/image/ab67616d00001e0247cbd521916fc422be1a5c9a",
+    "duration": "2:54",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/fui-mlk.mp3"
+  },
+  {
+    "id": "pode-me-bloquear-nilo",
+    "name": "Pode Me Bloquear",
+    "artist": "Nilo",
+    "artistId": "nilo",
+    "image": "https://i.scdn.co/image/ab67616d00001e02c85fa2e60afc7883d372af4b",
+    "duration": "2:29",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/fui-mlk.mp3"
+  },
+  {
+    "id": "sorrisin-de-puto-nilo",
+    "name": "Sorrisin De Puto",
+    "artist": "Nilo",
+    "artistId": "nilo",
+    "image": "https://i.scdn.co/image/ab67616d00001e02a9e219620673d2538903ff42",
+    "duration": "1:46",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/fui-mlk.mp3"
+  },
+  {
+    "id": "mtg-sequelei-topo-sessions-vol-3-nilo",
+    "name": "MTG SEQUELEI - TOPO SESSIONS VOL. 3",
+    "artist": "Nilo",
+    "artistId": "nilo",
+    "image": "https://i.scdn.co/image/ab67616d00001e0291283a0e9a7c6a329e768c50",
+    "duration": "2:08",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/fui-mlk.mp3"
+  },
+  {
+    "id": "fui-muleque-nilo",
+    "name": "Fui Muleque",
+    "artist": "Nilo",
+    "artistId": "nilo",
+    "image": "https://i.scdn.co/image/ab67616d00001e023b4601ac40b3bf6208744093",
+    "duration": "2:41",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/fui-mlk.mp3"
+  },
+  {
+    "id": "whisky-importado-nilo",
+    "name": "Whisky Importado",
+    "artist": "Nilo",
+    "artistId": "nilo",
+    "image": "https://i.scdn.co/image/ab67616d00001e02cd79eddeee972fe633a1d70e",
+    "duration": "3:27",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/fui-mlk.mp3"
+  },
+  {
+    "id": "eu-nasci-assim-nilo",
+    "name": "Eu Nasci Assim",
+    "artist": "Nilo",
+    "artistId": "nilo",
+    "image": "https://i.scdn.co/image/ab67616d00001e02e9a953a49142cb530d6c3fed",
+    "duration": "3:41",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/fui-mlk.mp3"
+  },
+  {
+    "id": "mtg-pode-me-bloquear-nilo",
+    "name": "MTG Pode Me Bloquear",
+    "artist": "Nilo",
+    "artistId": "nilo",
+    "image": "https://i.scdn.co/image/ab67616d00001e02751391b4c3cd10e94aa648d5",
+    "duration": "1:36",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/fui-mlk.mp3"
+  },
+  {
+    "id": "sorrisin-de-puto-nilo-2",
+    "name": "Sorrisin de Puto",
+    "artist": "Nilo",
+    "artistId": "nilo",
+    "image": "https://i.scdn.co/image/ab67616d00001e0245b867536aed4c0ade37adb3",
+    "duration": "2:17",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/fui-mlk.mp3"
+  },
+  {
+    "id": "mini-saia-nilo",
+    "name": "Mini Saia",
+    "artist": "Nilo",
+    "artistId": "nilo",
+    "image": "https://i.scdn.co/image/ab67616d00001e02ddf45c5c53aec81dc3b18188",
+    "duration": "3:30",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/fui-mlk.mp3"
+  },
+  {
+    "id": "um-palmo-ao-vivo-luan-pereira",
+    "name": "UM PALMO - Ao Vivo",
+    "artist": "Luan Pereira",
+    "artistId": "luan-pereira",
+    "image": "https://i.scdn.co/image/ab67616d00001e02971d3cfd684cdda409b2fd0e",
+    "duration": "2:18",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/body-splash.mp3"
+  },
+  {
+    "id": "body-splash-ao-vivo-luan-pereira",
+    "name": "Body Splash - Ao Vivo",
+    "artist": "Luan Pereira",
+    "artistId": "luan-pereira",
+    "image": "https://i.scdn.co/image/ab67616d00001e025149293f9363bf98647d6636",
+    "duration": "2:34",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/body-splash.mp3"
+  },
+  {
+    "id": "saveiro-luan-pereira",
+    "name": "Saveiro",
+    "artist": "Luan Pereira",
+    "artistId": "luan-pereira",
+    "image": "https://i.scdn.co/image/ab67616d00001e028918fa0c3cf355061519f67c",
+    "duration": "2:24",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/body-splash.mp3"
+  },
+  {
+    "id": "wi-fi-ao-vivo-luan-pereira",
+    "name": "Wi-Fi - Ao Vivo",
+    "artist": "Luan Pereira",
+    "artistId": "luan-pereira",
+    "image": "https://i.scdn.co/image/ab67616d00001e027793aab53413a2d1c45179b3",
+    "duration": "2:41",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/body-splash.mp3"
+  },
+  {
+    "id": "sogra-ao-vivo-luan-pereira",
+    "name": "SOGRA - Ao Vivo",
+    "artist": "Luan Pereira",
+    "artistId": "luan-pereira",
+    "image": "https://i.scdn.co/image/ab67616d00001e02971d3cfd684cdda409b2fd0e",
+    "duration": "2:47",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/body-splash.mp3"
+  },
+  {
+    "id": "aceita-que-ela-ta-comigo-ao-vivo-luan-pereira",
+    "name": "Aceita Que Ela Tá Comigo - Ao Vivo",
+    "artist": "Luan Pereira",
+    "artistId": "luan-pereira",
+    "image": "https://i.scdn.co/image/ab67616d00001e02462239ad51bf390607c6854f",
+    "duration": "2:33",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/body-splash.mp3"
+  },
+  {
+    "id": "falta-de-que-luan-pereira",
+    "name": "FALTA DE QUÊ?",
+    "artist": "Luan Pereira",
+    "artistId": "luan-pereira",
+    "image": "https://i.scdn.co/image/ab67616d00001e024f661bf90b04b29935a931a1",
+    "duration": "2:32",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/body-splash.mp3"
+  },
+  {
+    "id": "de-antes-pra-hoje-luan-pereira",
+    "name": "DE ANTES PRA HOJE",
+    "artist": "Luan Pereira",
+    "artistId": "luan-pereira",
+    "image": "https://i.scdn.co/image/ab67616d00001e02674119092640472d8e59c2c8",
+    "duration": "3:24",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/body-splash.mp3"
+  },
+  {
+    "id": "fazendeiro-ao-vivo-luan-pereira",
+    "name": "FAZENDEIRO - Ao Vivo",
+    "artist": "Luan Pereira",
+    "artistId": "luan-pereira",
+    "image": "https://i.scdn.co/image/ab67616d00001e02971d3cfd684cdda409b2fd0e",
+    "duration": "2:11",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/body-splash.mp3"
+  },
+  {
+    "id": "depois-do-rodeio-luan-pereira",
+    "name": "DEPOIS DO RODEIO",
+    "artist": "Luan Pereira",
+    "artistId": "luan-pereira",
+    "image": "https://i.scdn.co/image/ab67616d00001e02f72284893884b5bb83353a3b",
+    "duration": "2:45",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/body-splash.mp3"
+  },
+  {
+    "id": "sujeito-homem-ao-vivo-guilherme-e-benuto",
+    "name": "Sujeito Homem - Ao Vivo",
+    "artist": "Guilherme & Benuto",
+    "artistId": "guilherme-e-benuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e0265bf696c1df34686746b73c4",
+    "duration": "2:58",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/sujeito-homem.mp3"
+  },
+  {
+    "id": "fechando-o-circo-ao-vivo-guilherme-e-benuto",
+    "name": "Fechando o Circo - Ao Vivo",
+    "artist": "Guilherme & Benuto",
+    "artistId": "guilherme-e-benuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e0231f12348a3c599711764f399",
+    "duration": "2:14",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/sujeito-homem.mp3"
+  },
+  {
+    "id": "manda-um-oi-ao-vivo-guilherme-e-benuto",
+    "name": "Manda um Oi - Ao Vivo",
+    "artist": "Guilherme & Benuto",
+    "artistId": "guilherme-e-benuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e0268669c389be5d24e7d22f750",
+    "duration": "2:46",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/sujeito-homem.mp3"
+  },
+  {
+    "id": "chorosa-ao-vivo-guilherme-e-benuto",
+    "name": "Chorosa - Ao Vivo",
+    "artist": "Guilherme & Benuto",
+    "artistId": "guilherme-e-benuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e021941a0bf9eab9be2ee17d4b0",
+    "duration": "2:35",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/sujeito-homem.mp3"
+  },
+  {
+    "id": "duas-tres-guilherme-e-benuto",
+    "name": "Duas Três",
+    "artist": "Guilherme & Benuto",
+    "artistId": "guilherme-e-benuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e02f5b0de3662611ca2985cae11",
+    "duration": "2:36",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/sujeito-homem.mp3"
+  },
+  {
+    "id": "haja-colirio-feat-hugo-e-guilherme-ao-vivo-guilherme-e-benuto",
+    "name": "Haja Colírio (feat. Hugo & Guilherme) - Ao Vivo",
+    "artist": "Guilherme & Benuto",
+    "artistId": "guilherme-e-benuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e02c92447425bf70c686c93c514",
+    "duration": "2:53",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/sujeito-homem.mp3"
+  },
+  {
+    "id": "termino-covarde-ao-vivo-guilherme-e-benuto",
+    "name": "Término Covarde - Ao Vivo",
+    "artist": "Guilherme & Benuto",
+    "artistId": "guilherme-e-benuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e021941a0bf9eab9be2ee17d4b0",
+    "duration": "2:33",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/sujeito-homem.mp3"
+  },
+  {
+    "id": "torre-eiffel-ao-vivo-guilherme-e-benuto",
+    "name": "Torre Eiffel - Ao Vivo",
+    "artist": "Guilherme & Benuto",
+    "artistId": "guilherme-e-benuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e0269b7ad43c232770044b8e107",
+    "duration": "3:22",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/sujeito-homem.mp3"
+  },
+  {
+    "id": "beijo-equivocado-guilherme-e-benuto",
+    "name": "Beijo Equivocado",
+    "artist": "Guilherme & Benuto",
+    "artistId": "guilherme-e-benuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e0206592b394c38e8fc7c01ff61",
+    "duration": "2:36",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/sujeito-homem.mp3"
+  },
+  {
+    "id": "vestido-curto-ao-vivo-guilherme-e-benuto",
+    "name": "Vestido Curto - Ao Vivo",
+    "artist": "Guilherme & Benuto",
+    "artistId": "guilherme-e-benuto",
+    "image": "https://i.scdn.co/image/ab67616d00001e02462d242561ae2ceac784fe18",
+    "duration": "2:31",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/sujeito-homem.mp3"
+  },
+  {
+    "id": "leao-marilia-mendonca",
+    "name": "Leão",
+    "artist": "Marília Mendonça",
+    "artistId": "marilia-mendonca",
+    "image": "https://i.scdn.co/image/ab67616d00001e02cca35237571dbce12a43fbb4",
+    "duration": "2:46",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/dois-enganados.mp3"
+  },
+  {
+    "id": "dois-enganados-marilia-mendonca",
+    "name": "Dois Enganados",
+    "artist": "Marília Mendonça",
+    "artistId": "marilia-mendonca",
+    "image": "https://i.scdn.co/image/ab67616d00001e02f780a237b116b5decb468d75",
+    "duration": "2:52",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/dois-enganados.mp3"
+  },
+  {
+    "id": "troca-de-calcada-marilia-mendonca",
+    "name": "Troca de Calçada",
+    "artist": "Marília Mendonça",
+    "artistId": "marilia-mendonca",
+    "image": "https://i.scdn.co/image/ab67616d00001e025eba99fd76c96ae206756326",
+    "duration": "3:23",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/dois-enganados.mp3"
+  },
+  {
+    "id": "infiel-ao-vivo-marilia-mendonca",
+    "name": "Infiel - Ao Vivo",
+    "artist": "Marília Mendonça",
+    "artistId": "marilia-mendonca",
+    "image": "https://i.scdn.co/image/ab67616d00001e027b4293f65f8fe7003c29279c",
+    "duration": "3:21",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/dois-enganados.mp3"
+  },
+  {
+    "id": "como-faz-com-ela-ao-vivo-marilia-mendonca",
+    "name": "Como Faz Com Ela - Ao Vivo",
+    "artist": "Marília Mendonça",
+    "artistId": "marilia-mendonca",
+    "image": "https://i.scdn.co/image/ab67616d00001e027b4293f65f8fe7003c29279c",
+    "duration": "2:30",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/dois-enganados.mp3"
+  },
+  {
+    "id": "supera-ao-vivo-marilia-mendonca",
+    "name": "Supera - Ao Vivo",
+    "artist": "Marília Mendonça",
+    "artistId": "marilia-mendonca",
+    "image": "https://i.scdn.co/image/ab67616d00001e021e23e8a7efc947b1d7e5836e",
+    "duration": "2:27",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/dois-enganados.mp3"
+  },
+  {
+    "id": "de-quem-e-a-culpa-marilia-mendonca",
+    "name": "De Quem É A Culpa?",
+    "artist": "Marília Mendonça",
+    "artistId": "marilia-mendonca",
+    "image": "https://i.scdn.co/image/ab67616d00001e021e8897179af39a4aaa591be7",
+    "duration": "3:40",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/dois-enganados.mp3"
+  },
+  {
+    "id": "vai-la-em-casa-hoje-ao-vivo-marilia-mendonca",
+    "name": "Vai Lá Em Casa Hoje - Ao Vivo",
+    "artist": "Marília Mendonça",
+    "artistId": "marilia-mendonca",
+    "image": "https://i.scdn.co/image/ab67616d00001e023e31e22966bafac96b433824",
+    "duration": "3:11",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/dois-enganados.mp3"
+  },
+  {
+    "id": "eu-sei-de-cor-ao-vivo-marilia-mendonca",
+    "name": "Eu Sei de Cor - Ao Vivo",
+    "artist": "Marília Mendonça",
+    "artistId": "marilia-mendonca",
+    "image": "https://i.scdn.co/image/ab67616d00001e0292aaf0254618b4de33029ab1",
+    "duration": "3:05",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/dois-enganados.mp3"
+  },
+  {
+    "id": "esqueca-me-se-for-capaz-marilia-mendonca",
+    "name": "Esqueça-Me Se For Capaz",
+    "artist": "Marília Mendonça",
+    "artistId": "marilia-mendonca",
+    "image": "https://i.scdn.co/image/ab67616d00001e024ed454af2f9a6719f4155241",
+    "duration": "2:49",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/dois-enganados.mp3"
+  },
+  {
+    "id": "parece-ao-vivo-luan-santana",
+    "name": "PARECE - Ao Vivo",
+    "artist": "Luan Santana",
+    "artistId": "luan-santana",
+    "image": "https://i.scdn.co/image/ab67616d00001e0272f5ede1b025cf73249c83ce",
+    "duration": "2:24",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/parece.mp3"
+  },
+  {
+    "id": "clone-ao-vivo-luan-santana",
+    "name": "CLONE - Ao Vivo",
+    "artist": "Luan Santana",
+    "artistId": "luan-santana",
+    "image": "https://i.scdn.co/image/ab67616d00001e0272f5ede1b025cf73249c83ce",
+    "duration": "2:44",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/parece.mp3"
+  },
+  {
+    "id": "certeza-ao-vivo-luan-santana",
+    "name": "CERTEZA - Ao Vivo",
+    "artist": "Luan Santana",
+    "artistId": "luan-santana",
+    "image": "https://i.scdn.co/image/ab67616d00001e0272f5ede1b025cf73249c83ce",
+    "duration": "3:08",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/parece.mp3"
+  },
+  {
+    "id": "melacao-ao-vivo-luan-santana",
+    "name": "Melação - Ao Vivo",
+    "artist": "Luan Santana",
+    "artistId": "luan-santana",
+    "image": "https://i.scdn.co/image/ab67616d00001e0273f044b863be0033982cd767",
+    "duration": "2:57",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/parece.mp3"
+  },
+  {
+    "id": "eu-sou-sentimento-luan-santana",
+    "name": "EU SOU SENTIMENTO",
+    "artist": "Luan Santana",
+    "artistId": "luan-santana",
+    "image": "https://i.scdn.co/image/ab67616d00001e0282344e9572ebd4236160c6fb",
+    "duration": "3:06",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/parece.mp3"
+  },
+  {
+    "id": "tudo-que-voce-quiser-ao-vivo-luan-santana",
+    "name": "Tudo Que Você Quiser - Ao Vivo",
+    "artist": "Luan Santana",
+    "artistId": "luan-santana",
+    "image": "https://i.scdn.co/image/ab67616d00001e0293b7f0d53b20302ee6e28f13",
+    "duration": "4:09",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/parece.mp3"
+  },
+  {
+    "id": "eu-voce-o-mar-e-ela-luan-santana",
+    "name": "Eu, Você, O Mar e Ela",
+    "artist": "Luan Santana",
+    "artistId": "luan-santana",
+    "image": "https://i.scdn.co/image/ab67616d00001e021711f153c860d22a47e70893",
+    "duration": "3:07",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/parece.mp3"
+  },
+  {
+    "id": "deja-vu-luan-santana",
+    "name": "DEJA VU",
+    "artist": "Luan Santana",
+    "artistId": "luan-santana",
+    "image": "https://i.scdn.co/image/ab67616d00001e02e035c09f33e2a896edef4bdb",
+    "duration": "3:19",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/parece.mp3"
+  },
+  {
+    "id": "meio-termo-ao-vivo-luan-santana",
+    "name": "MEIO TERMO - Ao Vivo",
+    "artist": "Luan Santana",
+    "artistId": "luan-santana",
+    "image": "https://i.scdn.co/image/ab67616d00001e02845b7e5dfb634d609b154e7a",
+    "duration": "2:55",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/parece.mp3"
+  },
+  {
+    "id": "chuva-de-arroz-ao-vivo-luan-santana",
+    "name": "Chuva de Arroz - Ao Vivo",
+    "artist": "Luan Santana",
+    "artistId": "luan-santana",
+    "image": "https://i.scdn.co/image/ab67616d00001e02c847c97de21b491fc0daf8b5",
+    "duration": "3:06",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/parece.mp3"
+  },
+  {
+    "id": "nada-com-nada-ao-vivo-gustavo-mioto",
+    "name": "Nada Com Nada - Ao Vivo",
+    "artist": "Gustavo Mioto",
+    "artistId": "gustavo-mioto",
+    "image": "https://i.scdn.co/image/ab67616d00001e02d2fc1ee38f06c4c760380925",
+    "duration": "2:41",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/nada-com-nada.mp3"
+  },
+  {
+    "id": "me-caiu-tao-bem-ao-vivo-gustavo-mioto",
+    "name": "Me Caiu Tão Bem - Ao Vivo",
+    "artist": "Gustavo Mioto",
+    "artistId": "gustavo-mioto",
+    "image": "https://i.scdn.co/image/ab67616d00001e02c61b4691d0ba09631399ffd3",
+    "duration": "2:36",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/nada-com-nada.mp3"
+  },
+  {
+    "id": "fronteira-ao-vivo-gustavo-mioto",
+    "name": "Fronteira - Ao Vivo",
+    "artist": "Gustavo Mioto",
+    "artistId": "gustavo-mioto",
+    "image": "https://i.scdn.co/image/ab67616d00001e0262af36bd5c8f7c12a5b0c6d8",
+    "duration": "2:46",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/nada-com-nada.mp3"
+  },
+  {
+    "id": "anti-amor-ao-vivo-gustavo-mioto",
+    "name": "Anti Amor - Ao Vivo",
+    "artist": "Gustavo Mioto",
+    "artistId": "gustavo-mioto",
+    "image": "https://i.scdn.co/image/ab67616d00001e02047ad702243f8d6ff1318fe0",
+    "duration": "2:45",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/nada-com-nada.mp3"
+  },
+  {
+    "id": "eu-gosto-assim-ao-vivo-gustavo-mioto",
+    "name": "Eu Gosto Assim - Ao Vivo",
+    "artist": "Gustavo Mioto",
+    "artistId": "gustavo-mioto",
+    "image": "https://i.scdn.co/image/ab67616d00001e0219bb2fb697a42c1084d71f6c",
+    "duration": "2:28",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/nada-com-nada.mp3"
+  },
+  {
+    "id": "solteiro-nao-trai-ao-vivo-gustavo-mioto",
+    "name": "Solteiro Não Trai - Ao Vivo",
+    "artist": "Gustavo Mioto",
+    "artistId": "gustavo-mioto",
+    "image": "https://i.scdn.co/image/ab67616d00001e024abfa282f55d62fcf562de69",
+    "duration": "3:07",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/nada-com-nada.mp3"
+  },
+  {
+    "id": "eu-fujo-gustavo-mioto",
+    "name": "Eu Fujo",
+    "artist": "Gustavo Mioto",
+    "artistId": "gustavo-mioto",
+    "image": "https://i.scdn.co/image/ab67616d00001e02ffd2d660deff5b892388b8db",
+    "duration": "2:37",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/nada-com-nada.mp3"
+  },
+  {
+    "id": "contramao-ao-vivo-gustavo-mioto",
+    "name": "Contramão - Ao Vivo",
+    "artist": "Gustavo Mioto",
+    "artistId": "gustavo-mioto",
+    "image": "https://i.scdn.co/image/ab67616d00001e02047ad702243f8d6ff1318fe0",
+    "duration": "3:11",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/nada-com-nada.mp3"
+  },
+  {
+    "id": "cama-embrasa-gustavo-mioto",
+    "name": "Cama Embrasa",
+    "artist": "Gustavo Mioto",
+    "artistId": "gustavo-mioto",
+    "image": "https://i.scdn.co/image/ab67616d00001e0247084e79f27e97b3b4f21ba0",
+    "duration": "2:58",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/nada-com-nada.mp3"
+  },
+  {
+    "id": "com-ou-sem-mim-ao-vivo-gustavo-mioto",
+    "name": "Com Ou Sem Mim - Ao Vivo",
+    "artist": "Gustavo Mioto",
+    "artistId": "gustavo-mioto",
+    "image": "https://i.scdn.co/image/ab67616d00001e0234be7f78f89236075cc69c56",
+    "duration": "3:21",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/nada-com-nada.mp3"
+  },
+  {
+    "id": "ima-de-problema-henry-freitas",
+    "name": "Imã de Problema",
+    "artist": "Henry Freitas",
+    "artistId": "henry-freitas",
+    "image": "https://i.scdn.co/image/ab67616d00001e028594dca64e3bb87aa620362e",
+    "duration": "2:17",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ima-de-problema.mp3"
+  },
+  {
+    "id": "tando-henry-freitas",
+    "name": "Tando",
+    "artist": "Henry Freitas",
+    "artistId": "henry-freitas",
+    "image": "https://i.scdn.co/image/ab67616d00001e02ae682a9f57cbb545e5d20a17",
+    "duration": "3:32",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ima-de-problema.mp3"
+  },
+  {
+    "id": "dia-1-versao-forro-henry-freitas",
+    "name": "Dia 1 - Versão Forró",
+    "artist": "Henry Freitas",
+    "artistId": "henry-freitas",
+    "image": "https://i.scdn.co/image/ab67616d00001e023a4e35b91f953a8be1848c2e",
+    "duration": "2:54",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ima-de-problema.mp3"
+  },
+  {
+    "id": "toque-de-romance-feat-dodo-pressao-remix-forro-henry-freitas",
+    "name": "Toque de Romance (feat. Dodô Pressão) - Remix Forró",
+    "artist": "Henry Freitas",
+    "artistId": "henry-freitas",
+    "image": "https://i.scdn.co/image/ab67616d00001e028594dca64e3bb87aa620362e",
+    "duration": "3:37",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ima-de-problema.mp3"
+  },
+  {
+    "id": "tem-cafe-henry-freitas",
+    "name": "Tem Café",
+    "artist": "Henry Freitas",
+    "artistId": "henry-freitas",
+    "image": "https://i.scdn.co/image/ab67616d00001e02606797e233df5f9099190dc9",
+    "duration": "2:38",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ima-de-problema.mp3"
+  },
+  {
+    "id": "barulho-do-prazer-henry-freitas",
+    "name": "Barulho do Prazer",
+    "artist": "Henry Freitas",
+    "artistId": "henry-freitas",
+    "image": "https://i.scdn.co/image/ab67616d00001e021f2dfab84eb482d552e15826",
+    "duration": "2:30",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ima-de-problema.mp3"
+  },
+  {
+    "id": "eu-nem-lembro-henry-freitas",
+    "name": "Eu Nem Lembro",
+    "artist": "Henry Freitas",
+    "artistId": "henry-freitas",
+    "image": "https://i.scdn.co/image/ab67616d00001e029bb5775ce0dfc66b855f9bda",
+    "duration": "2:39",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ima-de-problema.mp3"
+  },
+  {
+    "id": "malvadinho-sei-que-ela-e-do-job-henry-freitas",
+    "name": "Malvadinho (Sei Que Ela é do Job)",
+    "artist": "Henry Freitas",
+    "artistId": "henry-freitas",
+    "image": "https://i.scdn.co/image/ab67616d00001e0276a4c1b1067d49c85c151351",
+    "duration": "3:13",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ima-de-problema.mp3"
+  },
+  {
+    "id": "novinha-bandida-henry-freitas",
+    "name": "Novinha Bandida",
+    "artist": "Henry Freitas",
+    "artistId": "henry-freitas",
+    "image": "https://i.scdn.co/image/ab67616d00001e02926e93b1e9507dc027ab7f90",
+    "duration": "2:46",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ima-de-problema.mp3"
+  },
+  {
+    "id": "match-perfeito-henry-freitas",
+    "name": "Match Perfeito",
+    "artist": "Henry Freitas",
+    "artistId": "henry-freitas",
+    "image": "https://i.scdn.co/image/ab67616d00001e021a28c191d45f61eb7b7af3b1",
+    "duration": "1:47",
+    "audio": "https://jornada-fullstack.s3.us-east-2.amazonaws.com/ima-de-problema.mp3"
+  }
+]

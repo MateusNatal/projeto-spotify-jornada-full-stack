@@ -1,0 +1,54 @@
+name: CI e deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --prefix back-end
+      - run: npm ci --prefix front-end
+      - run: npm test --prefix back-end
+      - run: npm run lint --prefix front-end
+      - run: npm test --prefix front-end
+
+  # Versão estática no GitHub Pages: sem API, usa os dados empacotados.
+  pages:
+    if: github.event_name != 'pull_request'
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --prefix front-end
+      - run: npm run build --prefix front-end
+        env:
+          VITE_BASE: /${{ github.event.repository.name }}/
+          VITE_API_URL: ""
+      # Rotas como /artist/x precisam abrir o app mesmo sem servidor.
+      - run: cp front-end/dist/index.html front-end/dist/404.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: front-end/dist
+      - id: deployment
+        uses: actions/deploy-pages@v4

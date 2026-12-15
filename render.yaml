@@ -1,0 +1,15 @@
+# Blueprint do Render: um único serviço que entrega a API e o front compilado.
+services:
+  - type: web
+    name: sintonia
+    runtime: node
+    plan: free
+    buildCommand: npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      # Opcional: sem ela a API usa os dados de /data em memória.
+      - key: MONGODB_URI
+        sync: false

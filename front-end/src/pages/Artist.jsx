@@ -1,52 +1,62 @@
-import React from "react";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faCirclePlay } from "@fortawesome/free-solid-svg-icons";
-import { Link, useParams } from "react-router-dom";
-import SongList from "../components/SongList";
-import { artistArray } from "../assets/database/artists";
-import { songsArray } from "../assets/database/songs";
+import { useParams } from "react-router-dom";
+import { Shuffle } from "lucide-react";
+import { api } from "../api/client.js";
+import { useApi } from "../hooks/useApi.js";
+import { useDocumentTitle } from "../hooks/useDocumentTitle.js";
+import { usePlayer } from "../player/contexts.js";
+import { TrackList } from "../components/TrackList.jsx";
+import { PlayListButton } from "../components/PlayListButton.jsx";
+import { isSameList } from "../player/playerReducer.js";
+import { ErrorState, PageSkeleton } from "../components/states.jsx";
+import { totalDuration } from "../utils/time.js";
 
-const Artist = () => {
+export function Artist() {
   const { id } = useParams();
-  const { name, banner } = artistArray.filter(
-    (currentArtistObj) => currentArtistObj._id === id
-  )[0];
+  const { data: artist, error, loading, retry } = useApi(() => api.artist(id), `artist:${id}`);
+  const { queue, shuffle, toggleShuffle, playQueue } = usePlayer();
+  useDocumentTitle(artist?.name);
 
-  const songsArrayFromArtist = songsArray.filter(
-    (currentSongObj) => currentSongObj.artist === name
-  );
+  if (error) return <ErrorState error={error} onRetry={retry} />;
+  if (loading) return <PageSkeleton />;
 
-  const randomIndex = Math.floor(
-    Math.random() * (songsArrayFromArtist.length - 1)
-  );
+  const { name, banner, image, songs } = artist;
 
-  const randomIdFromArtist = songsArrayFromArtist[randomIndex]._id;
+  const shufflePlay = () => {
+    if (!shuffle) toggleShuffle();
+    if (!isSameList(queue, songs)) {
+      playQueue(songs, Math.floor(Math.random() * songs.length));
+    }
+  };
 
   return (
-    <div className="artist">
-      <div
-        className="artist__header"
-        style={{
-          backgroundImage: `linear-gradient(to bottom, var(--_shade), var(--_shade)), url(${banner})`,
-        }}
-      >
-        <h2 className="artist__title">{name}</h2>
-      </div>
+    <div className="page page--flush">
+      <header className="hero" style={{ "--hero-image": `url(${banner || image})` }}>
+        <div className="hero__content">
+          <p className="hero__eyebrow">Artista</p>
+          <h1 className="hero__title">{name}</h1>
+          <p className="hero__meta">
+            {songs.length} músicas · {totalDuration(songs)}
+          </p>
+        </div>
+      </header>
 
-      <div className="artist__body">
-        <h2>Populares</h2>
+      <div className="page__body">
+        <div className="actions">
+          <PlayListButton songs={songs} label={`músicas de ${name}`} />
+          <button
+            type="button"
+            className={`icon-button icon-button--large ${shuffle ? "is-active" : ""}`}
+            onClick={shufflePlay}
+            aria-label={`Tocar ${name} no modo aleatório`}
+            title="Aleatório"
+          >
+            <Shuffle size={26} />
+          </button>
+        </div>
 
-        <SongList songsArray={songsArrayFromArtist} />
-
-        <Link to={`/song/${randomIdFromArtist}`}>
-          <FontAwesomeIcon
-            className="single-item__icon single-item__icon--artist"
-            icon={faCirclePlay}
-          />
-        </Link>
+        <h2 className="section__title">Populares</h2>
+        <TrackList songs={songs} showArtist={false} label={`Músicas de ${name}`} />
       </div>
     </div>
   );
-};
-
-export default Artist;
+}

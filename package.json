@@ -1,17 +1,19 @@
 {
-  "dependencies": {
-    "cors": "^2.8.5",
-    "mongodb": "^6.13.0"
-  },
-  "name": "gabarito-da-aula-1",
+  "name": "sintonia",
   "version": "1.0.0",
-  "main": "index.js",
-  "scripts": {
-    "build": "npm install --prefix back-end && npm install --prefix front-end && npm run build --prefix front-end ",
-    "start": "npm run start --prefix back-end"
+  "description": "Player de música full stack: React + Vite no front, Node.js + Express + MongoDB na API.",
+  "private": true,
+  "engines": {
+    "node": ">=22"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": ""
+  "scripts": {
+    "install:all": "npm install --prefix back-end && npm install --prefix front-end",
+    "build": "npm ci --prefix back-end --omit=dev && npm ci --prefix front-end && npm run build --prefix front-end",
+    "start": "npm start --prefix back-end",
+    "dev:api": "npm run dev --prefix back-end",
+    "dev:web": "npm run dev --prefix front-end",
+    "test": "npm test --prefix back-end && npm test --prefix front-end",
+    "lint": "npm run lint --prefix front-end"
+  },
+  "license": "MIT"
 }
